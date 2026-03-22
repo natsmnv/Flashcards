@@ -1,0 +1,20 @@
+:root {
+  color-scheme: light dark;
+  --background-color: #F8F6FD;
+  --flashcard-color: #ECE7F9;
+  --text-color: #322C4B;
+  --border-color: #d1c2f6;
+  --button-color: #DDD4F7;
+  --button-hover-color: #CFC2F4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: #1E1B2E;
+    --flashcard-color: #2A243F;
+    --text-color: #F3EEFF;
+    --border-color: #5E4B8B;
+    --button-color: #4A3A6A;
+    --button-hover-color: #5B4A80;
+  }
+}
